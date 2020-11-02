@@ -6,8 +6,13 @@ MVP list
 
 * Game controls modal
 * Start/Pause button
+* Score board and level timer
 * Player modal that can move left, right, and jump.
 * Enemies that can attack and injure the player.
 * Store area where player can spend points to buy upgrades.
+  * Move speed
+  * Jump height
+  * Bullet pierce
+  * Consumable bomb to clear all enemies on screen
 * README
 
